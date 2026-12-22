@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有月传媒集团_影视内容制作与品牌传播_全案营销整合服务</title>
+<meta name="description" content="有月传媒集团专注影视内容制作、品牌传播与全案营销整合，提供纪录片、短视频、品牌影像、活动执行及数字传播服务，助力企业与城市品牌长期增长。">
+<meta name="keywords" content="有月传媒集团,影视内容制作,品牌传播,全案营销整合,短视频制作,纪录片拍摄,品牌影像">
+<meta name="author" content="有月传媒集团">
+<meta property="og:title" content="有月传媒集团｜影视内容制作与品牌传播">
+<meta property="og:description" content="有月传媒集团以内容为核心，整合影视制作、品牌传播与数字营销，为客户提供从创意到落地的全案服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7bbf;
+  --brand-deep:#14344f;
+  --accent:#e2a33c;
+  --accent-soft:#f6e7c8;
+  --ink:#1b2430;
+  --muted:#5d6b7a;
+  --line:#d8e0e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,52,79,.10);
+  --shadow-lg:0 18px 48px rgba(20,52,79,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.45vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(31,78,121,.28);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand-deep);font-weight:600;
+}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:999px;color:var(--muted);font-weight:600;font-size:.95rem;
+  transition:background .22s,color .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f1f9;color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav a:focus-visible,.nav-toggle:focus-visible{outline:3px solid rgba(47,123,191,.45);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(11,32,50,.94) 0%,rgba(31,78,121,.86) 46%,rgba(47,123,191,.62) 100%),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,163,60,.30),transparent 62%);pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(3.5rem,8vw,6.5rem) 0}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3.1rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.15rem);color:rgba(255,255,255,.86);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 10px 26px rgba(226,163,60,.36)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 32px rgba(226,163,60,.5)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(226,163,60,.7);outline-offset:3px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.85rem .9rem}
+.hero-stats strong{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1.02rem;margin:.9rem 0 .35rem;color:#fff}
+.hero-card p{font-size:.9rem;color:rgba(255,255,255,.8);margin:0}
+
+/* sections */
+.section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.18em;
+  color:var(--brand-2);background:#e6f1fb;padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-deep)}
+.section .sub{color:var(--muted);font-size:1rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.intro-media{position:relative}
+.intro-media img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.badge-float{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.75rem 1rem;box-shadow:var(--shadow);border-left:5px solid var(--accent);
+}
+.badge-float strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+.badge-float span{font-size:.8rem;color:var(--muted)}
+.intro-text h3{color:var(--brand);font-size:1.15rem}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--muted)}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+}
+
+/* services */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.8rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.filter-bar input[type="search"]:focus-visible{outline:3px solid rgba(47,123,191,.4);outline-offset:1px;border-color:var(--brand-2)}
+.chip{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-weight:600;font-size:.9rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(47,123,191,.4);outline-offset:2px}
+.filter-status{font-size:.85rem;color:var(--muted);margin-left:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9d3ea}
+.card-thumb{aspect-ratio:16/9;overflow:hidden;background:#dfe8f0}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-tag{font-size:.74rem;font-weight:800;letter-spacing:.1em;color:var(--brand-2);text-transform:uppercase}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin:.35rem 0 .5rem}
+.card p{font-size:.92rem;color:var(--muted);margin:0 0 1rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.85rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f1f6fb;border:1px solid transparent;
+  border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:600;color:var(--brand-deep);transition:all .2s;
+}
+.act:hover{background:#e2eefb;border-color:#c3dcf2}
+.act:focus-visible{outline:3px solid rgba(47,123,191,.4);outline-offset:2px}
+.act.liked{background:#fdecec;color:#c0392b}
+.act.saved{background:var(--accent-soft);color:#8a5a11}
+.hidden{display:none !important}
+
+/* cases */
+.case-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:stretch}
+.case-main{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column}
+.case-main img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-main-content{padding:1.4rem 1.5rem}
+.case-main-content h3{color:var(--brand-deep);font-size:1.25rem}
+.case-list{display:grid;gap:1rem}
+.case-item{
+  display:grid;grid-template-columns:104px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.8rem;transition:all .22s;align-items:center;
+}
+.case-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateX(4px)}
+.case-item img{width:104px;height:76px;border-radius:10px;object-fit:cover}
+.case-item h4{margin:0 0 .2rem;font-size:.98rem;color:var(--brand-deep)}
+.case-item p{margin:0;font-size:.85rem;color:var(--muted)}
+.meta-line{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em}
+
+/* news / insights */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;display:flex;flex-direction:column;transition:all .25s}
+.news-card:hover{box-shadow:var(--shadow-lg);border-color:#b9d3ea;transform:translateY(-4px)}
+.news-date{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.news-card h3{font-size:1.05rem;margin:.45rem 0 .6rem;color:var(--brand-deep)}
+.news-card p{font-size:.92rem;color:var(--muted)}
+.read-more{
+  margin-top:auto;background:none;border:none;padding:0;color:var(--brand);font-weight:700;font-size:.9rem;
+  display:inline-flex;align-items:center;gap:.35rem;align-self:flex-start;
+}
+.read-more:hover{color:var(--accent)}
+.read-more:focus-visible{outline:3px solid rgba(47,123,191,.4);outline-offset:3px;border-radius:6px}
+.news-card .extra{display:block;font-size:.9rem;color:var(--muted);margin-top:.7rem;border-top:1px dashed var(--line);padding-top:.7rem}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:#cfe1f1;display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* about + values */
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.value{background:linear-gradient(160deg,#ffffff,#f3f8fd);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem}
+.value h3{font-size:1.02rem;color:var(--brand);margin-bottom:.35rem}
+.value p{font-size:.9rem;color:var(--muted);margin:0}
+.about-split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;margin-bottom:2.4rem}
+.about-split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover}
+.quote{
+  background:var(--brand-deep);color:#fff;border-radius:var(--radius);padding:1.6rem 1.8rem;position:relative;
+  box-shadow:var(--shadow-lg);
+}
+.quote::before{content:"“";font-size:3.4rem;line-height:1;color:var(--accent);position:absolute;top:.4rem;left:1rem;opacity:.7}
+.quote p{position:relative;z-index:1;color:rgba(255,255,255,.92);padding-left:1.6rem;margin:0}
+.quote cite{display:block;font-style:normal;font-size:.85rem;color:var(--accent);margin-top:.8rem;padding-left:1.6rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--brand-deep);font-size:.98rem;
+}
+.faq-q:hover{background:#f5f9fd}
+.faq-q:focus-visible{outline:3px solid rgba(47,123,191,.4);outline-offset:-3px}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#e6f1fb;color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--accent);color:#20180a}
+.faq-a{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--muted);display:none}
+.faq-item.open .faq-a{display:block}
+
+/* contact */
+.contact{background:linear-gradient(150deg,var(--brand-deep),var(--brand) 70%);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;box-shadow:var(--shadow-lg)}
+.contact h2{color:#fff}
+.contact p{color:rgba(255,255,255,.85)}
+.contact-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:16px;padding:1.4rem}
+.contact-card li{display:flex;gap:.6rem;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.92rem;color:rgba(255,255,255,.9)}
+.contact-card li:last-child{border-bottom:none}
+.contact-card b{color:var(--accent);flex:0 0 auto}
+
+/* footer */
+.site-footer{background:#0f2739;color:#c7d6e3;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.9rem}
+.site-footer a{color:#c7d6e3;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{padding:.28rem 0;font-size:.9rem}
+.footer-brand p{font-size:.9rem;color:#9fb4c6;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8ba3b6}
+
+/* floating */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:grid;gap:.6rem;z-index:70}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1rem;transition:all .2s;
+}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.float-btn:focus-visible{outline:3px solid rgba(47,123,191,.45);outline-offset:2px}
+#backTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#backTop.show{opacity:1;pointer-events:auto}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:120;
+  background:#12293c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,26,40,.62);z-index:110;display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.7rem;box-shadow:var(--shadow-lg);
+  transform:translateY(14px) scale(.98);transition:transform .25s;max-height:86vh;overflow:auto;
+}
+.modal-backdrop.show .modal{transform:none}
+.modal h3{color:var(--brand-deep);font-size:1.15rem;margin-bottom:.4rem}
+.modal p{font-size:.93rem;color:var(--muted)}
+.modal-close{
+  float:right;background:#eef4fa;border:none;border-radius:50%;width:32px;height:32px;color:var(--brand-deep);
+  font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+.modal-close:focus-visible{outline:3px solid rgba(47,123,191,.45);outline-offset:2px}
+.modal ul li{font-size:.9rem;color:var(--muted);padding:.3rem 0;border-bottom:1px dashed var(--line)}
+.modal ul li:last-child{border-bottom:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .intro-grid,.about-split,.case-layout,.contact{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .hero-stats strong{font-size:1.05rem}
+  .filter-status{margin-left:0;width:100%}
+  .case-item{grid-template-columns:84px 1fr}
+  .case-item img{width:84px;height:66px}
+  .footer-grid{grid-template-columns:1fr}
+  .float-tools{right:.7rem;bottom:.9rem}
+  .float-btn{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"有月传媒集团",
+  "alternateName":"Youyue Media Group",
+  "description":"有月传媒集团专注影视内容制作、品牌传播与全案营销整合，提供纪录片、短视频、品牌影像、活动执行与数字传播服务。",
+  "foundingDate":"2014",
+  "areaServed":"全国",
+  "url":"https://www.youyuemedia.example",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "telephone":"+86-10-8000-6688",
+    "email":"hello@youyuemedia.example",
+    "availableLanguage":["zh-CN"]
+  },
+  "knowsAbout":["影视内容制作","品牌传播","全案营销整合","短视频制作","纪录片拍摄","品牌影像"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="有月传媒集团 首页">
+      <span class="logo-mark" aria-hidden="true">有月</span>
+      <span>有月传媒集团</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">集团简介</a>
+      <a href="#services">服务能力</a>
+      <a href="#cases">代表案例</a>
+      <a href="#news">洞察资讯</a>
+      <a href="#process">合作流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">内容驱动 · 传播有据</span>
+        <h1 id="hero-title">有月传媒集团：以<em>内容</em>为核心的影视制作与品牌传播伙伴</h1>
+        <p class="lead">从品牌影像、纪录片、短视频到全案营销整合，有月传媒集团把创意、拍摄、制作与传播连成一条完整链路。我们用可衡量的内容，帮助企业与城市品牌被看见、被记住、被选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看服务能力</a>
+          <a class="btn btn-ghost" href="#cases">浏览代表案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>深耕内容行业年数</span></div>
+          <div><strong>480+</strong><span>累计交付项目</span></div>
+          <div><strong>36</strong><span>覆盖城市与地区</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="重点项目推荐">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="有月传媒集团摄制组在户外进行品牌影像拍摄" loading="lazy">
+        <h2>2026 年度重点：城市影像志</h2>
+        <p>以纪实镜头记录城市产业与人文变迁，配套长短视频矩阵与线下展映，构建可持续传播的内容资产。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">集团简介</span>
+        <h2 id="about-title">一家懂商业逻辑的内容制作机构</h2>
+        <p class="sub">有月传媒集团成立于 2014 年，总部设在北京，在杭州、成都、广州设有内容工作室。我们相信，好的品牌传播不是把话说得 louder，而是把话说得更有依据。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-media">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=70" alt="有月传媒集团后期制作团队在调色与剪辑工位协作" loading="lazy">
+          <div class="badge-float">
+            <strong>全链路交付</strong>
+            <span>策略 · 创意 · 拍摄 · 制作 · 分发</span>
+          </div>
+        </div>
+        <div class="intro-text">
+          <h3>内容，是品牌最耐用的资产</h3>
+          <p>有月传媒集团的团队由导演、制片、编剧、摄影、后期、策略与媒介组成。我们不以单次拍摄为单位，而以内容的生命周期为单位思考：一支品牌影像如何在发布会上开场，如何在短视频平台被二次传播，如何在招商谈判中被反复引用。</p>
+          <ul class="check-list">
+            <li>策略先行：每个项目从传播目标出发，而非从设备清单出发</li>
+            <li>制片可控：标准化流程与节点管理，降低沟通与延期风险</li>
+            <li>制作精良：从 4K 到电影级摄影机阵列，匹配项目预算与质感要求</li>
+            <li>分发协同：同步规划横竖屏版本与平台适配素材，提高内容复用率</li>
+          </ul>
+        </div>
+      </div>
+      <div class="values">
+        <div class="value">
+          <h3>真实优先</h3>
+          <p>我们偏爱真实的场景与真实的人物。纪实性的表达让品牌传播更具可信度，也更容易被观看者信任。</p>
+        </div>
+        <div class="value">
+          <h3>叙事清晰</h3>
+          <p>三分钟讲清一件事，比十分钟讲不清楚更有价值。有月传媒集团在脚本阶段就解决结构问题。</p>
+        </div>
+        <div class="value">
+          <h3>数据回看</h3>
+          <p>内容上线后，我们与客户一起回看播放、完播、互动与转化数据，把经验沉淀为下一季内容策略。</p>
+        </div>
+        <div class="value">
+          <h3>长期陪伴</h3>
+          <p>多数客户与有月传媒集团合作超过三年。稳定的团队与统一的视觉语言，让品牌表达持续一致。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务能力</span>
+        <h2 id="services-title">影视内容制作与品牌传播的六大板块</h2>
+        <p class="sub">你可以按关键词搜索，也可以按类别筛选，快速定位有月传媒集团对应的服务内容。</p>
+      </div>
+      <div class="filter-bar">
+        <label class="sr-only" for="serviceSearch">搜索服务</label>
+        <input type="search" id="serviceSearch" placeholder="搜索：纪录片 / 短视频 / 活动 / 品牌影像…">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="film" aria-pressed="false">影视制作</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌传播</button>
+        <button class="chip" data-filter="digital" aria-pressed="false">数字营销</button>
+        <span class="filter-status" id="filterStatus" role="status" aria-live="polite"></span>
+      </div>
+      <div class="cards" id="serviceCards">
+        <article class="card" data-cat="film" data-keywords="纪录片 拍摄 城市 人文 纪实">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="有月传媒集团纪录片摄制组在街头拍摄人文纪实画面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">Film · 纪录片</span>
+            <h3>纪录片拍摄与人文记录</h3>
+            <p>为企业发展史、城市文化、产业基地定制纪录影像。从前期田野调研、人物访谈到多机位长周期跟拍，有月传媒集团交付具有时间厚度的作品。</p>
+            <div class="card-actions">
+              <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">128</span></button>
+              <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="brand" data-keywords="品牌 影像 宣传片 企业 形象">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="品牌团队会议中讨论有月传媒集团品牌影像创意方案" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">Brand · 品牌影像</span>
+            <h3>品牌形象片与宣传片</h3>
+            <p>面向企业官网、招商路演、行业展会与人才招聘的品牌影像。统一的视觉语言与稳定的叙事结构，让不同场合的品牌表达保持一致性。</p>
+            <div class="card-actions">
+              <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">214</span></button>
+              <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="digital" data-keywords="短视频 矩阵 平台 直播 传播">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="短视频拍摄现场手机竖屏画面与灯光布置" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">Digital · 短视频</span>
+            <h3>短视频矩阵与内容运营</h3>
+            <p>面向抖音、视频号、小红书等平台的竖屏内容生产。有月传媒集团提供选题策划、批量拍摄、剪辑包装与发布节奏建议，形成稳定的内容供给。</p>
+            <div class="card-actions">
+              <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">176</span></button>
+              <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="brand" data-keywords="活动 执行 发布会 展会 现场">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="发布会现场灯光与观众席，活动执行拍摄记录" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">Event · 活动执行</span>
+            <h3>发布会与活动影像执行</h3>
+            <p>新品发布会、行业峰会、开幕仪式与年度大会的现场执行与影像记录。含舞美视觉、导播多机位、直播推流与快剪物料当天交付。</p>
+            <div class="card-actions">
+              <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">92</span></button>
+              <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="film" data-keywords="后期 调色 剪辑 包装 特效">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="后期剪辑师在多屏工作站进行调色与特效包装" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">Post · 后期制作</span>
+            <h3>后期剪辑、调色与视觉包装</h3>
+            <p>剪辑结构重构、达芬奇调色、三维片头与动态图形包装。有月传媒集团后期团队与外拍团队同场协作，确保素材到成片的质感统一。</p>
+            <div class="card-actions">
+              <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">143</span></button>
+              <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="digital" data-keywords="全案 营销 整合 策略 投放 传播">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="营销团队查看传播数据看板进行效果复盘" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">Strategy · 全案营销</span>
+            <h3>全案营销整合与传播策略</h3>
+            <p>整合内容、媒介与线下场景的传播方案。从受众研究、传播主线到渠道排期与效果评估，有月传媒集团为客户提供一站式的整合服务。</p>
+            <div class="card-actions">
+              <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">187</span></button>
+              <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">代表案例</span>
+        <h2 id="cases-title">有月传媒集团的内容实践</h2>
+        <p class="sub">以下项目覆盖制造、文旅、消费与公共服务领域，重点展示我们在真实约束下的创意与执行能力。</p>
+      </div>
+      <div class="case-layout">
+        <article class="case-main">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=70" alt="城市海滨影像拍摄现场，有月传媒集团城市影像志项目" loading="lazy">
+          <div class="case-main-content">
+            <span class="meta-line">城市影像志 · 系列纪录片</span>
+            <h3>用十二集镜头，记录一座城市的产业转身</h3>
+            <p>项目历时十一个月，走访三十二位城市参与者，从码头工人到创业者，从老厂区到新园区。成片在本地电视台展播，并在短视频平台以竖屏切片形式二次传播，累计播放量超过一千二百万次。</p>
+            <p>有月传媒集团在此项目中承担总策划、拍摄与后期全流程，并同步输出招商版短剪、展陈环幕版本与社交平台素材包。</p>
+          </div>
+        </article>
+        <div class="case-list">
+          <article class="case-item">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=300&q=70" alt="制造业工厂车间拍摄现场，工人正在调试设备" loading="lazy">
+            <div>
+              <span class="meta-line">品牌影像 · 制造企业</span>
+              <h4>精密制造企业年度品牌片</h4>
+              <p>以三个零件串联企业三十年，交付中英双语版本，用于国际展会与海外招商。</p>
+            </div>
+          </article>
+          <article class="case-item">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=300&q=70" alt="山地文旅目的地风光，文旅品牌短视频取景地" loading="lazy">
+            <div>
+              <span class="meta-line">短视频 · 文旅目的地</span>
+              <h4>文旅目的地四季内容矩阵</h4>
+              <p>按季节节奏产出六十条短视频，围绕二十四节气与在地生活设计选题。</p>
+            </div>
+          </article>
+          <article class="case-item">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=300&q=70" alt="大型行业峰会现场，多机位导播直播执行" loading="lazy">
+            <div>
+              <span class="meta-line">活动执行 · 行业峰会</span>
+              <h4>年度行业峰会直播与快剪</h4>
+              <p>六机位导播、双语字幕直播，主论坛结束两小时内交付高光视频。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">洞察资讯</span>
+        <h2 id="news-title">内容行业观察与有月传媒集团动态</h2>
+        <p class="sub">我们持续记录内容制作与品牌传播领域的变化，也分享项目中的方法论。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">2026.12.03</span>
+          <h3>长视频与短视频的协同，正在成为品牌标配</h3>
+          <p>单一媒介的内容投放效率在下降，而同一素材的多版本复用能显著提升传播半径。</p>
+          <button class="read-more" data-more="品牌传播不再需要在“长”与“短”之间二选一。有月传媒集团在近两年的项目中采用“主线片＋切片＋竖屏原创”的组合结构：主线片承担叙事与说服，切片承担扩散，竖屏原创承担平台原生表达。这种结构让一次拍摄生产出十余种可用物料，显著降低了单位内容成本。">展开阅读 <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026.11.18</span>
+          <h3>纪录片式表达为何更受企业青睐</h3>
+          <p>比起口号式的宣传片，真实的工作现场与人物故事更容易获得长期信任。</p>
+          <button class="read-more" data-more="我们对近三年交付的品牌影像做了回看，发现采用纪实手法的作品在三年后仍被客户反复使用。原因在于纪实性内容具有时间价值：它记录的是真实改进与真实投入，而非某个阶段的广告语。有月传媒集团建议企业在年度传播中预留至少一个纪实向的项目。">收起</button>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026.10.29</span>
+          <h3>有月传媒集团发布内容合规与素材管理清单</h3>
+          <p>面向长期合作客户，提供素材归档、肖像授权与二次使用的标准化提醒。</p>
+          <button class="read-more" data-more="清单涵盖拍摄前授权确认、素材命名与备份规范、后期版本管理、平台发布审核五个环节。有月传媒集团在项目交付时同步提供素材目录与使用说明，帮助客户的传播团队在后续合作中快速检索可用内容。">展开阅读 <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026.09.22</span>
+          <h3>小团队如何拍出有质感的品牌片</h3>
+          <p>预算有限时，光的控制与场景选择比设备清单更能决定画面的完成度。</p>
+          <button class="read-more" data-more="有月传媒集团在多个中型预算项目里验证过同一套方法：先把一天拆成可控的拍摄单元，用自然光窗口安排实景，把复杂调度集中到最先拍摄的镜头，再用稳定的镜头语言统一全片质感。方法比器材更可复制。">展开阅读 <span aria-hidden="true">→</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">合作流程</span>
+        <h2 id="process-title">从需求沟通到内容上线，五个可控节点</h2>
+        <p class="sub">有月传媒集团用标准化流程承托创意的不确定性，让每一步都可预期、可确认。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>需求评估</h3>
+          <p>了解品牌阶段、传播目标、受众与预算边界，形成初步的内容判断与项目建议。</p>
+        </div>
+        <div class="step">
+          <h3>创意策划</h3>
+          <p>输出传播主线、脚本大纲与视觉参考，明确片长、风格与物料清单。</p>
+        </div>
+        <div class="step">
+          <h3>制片筹备</h3>
+          <p>完成勘景、选角、分镜与拍摄日程排布，锁定人员、场地与设备资源。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>现场双岗确认，当日素材备份，制片同步记录拍摄备忘与素材关键词。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付</h3>
+          <p>剪辑、调色、混音与包装审校，按平台规格输出多版本，并附素材与使用说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">团队与理念</span>
+        <h2 id="team-title">让专业的人，在一个团队里协作</h2>
+      </div>
+      <div class="about-split">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="有月传媒集团核心团队在工作室进行项目复盘讨论" loading="lazy">
+        <div>
+          <p>有月传媒集团采用项目制协作：每个项目由制片统筹，导演与策略共同参与前期判断，后期团队在脚本阶段即介入，避免“拍完才发现剪不完”。这种前置协作模式让沟通成本明显下降，也让创意在落地时不走形。</p>
+          <p>我们持续投入在三个方向：一是纪录短片的拍摄能力，二是多平台内容适配的流程能力，三是数据回看与内容复盘的方法能力。三者叠加，构成有月传媒集团区别于单点执行团队的核心。</p>
+          <div class="quote">
+            <p>我们不做只活一次的广告片，我们做能被反复使用的品牌资产。</p>
+            <cite>—— 有月传媒集团 内容创作方法论</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于合作，你可能想先了解这些</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一次品牌影像项目的周期通常是多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规品牌形象片的周期为四到六周：前期策划与脚本约一周，筹备与勘景一周，拍摄一至三天，后期剪辑与调色约两到三周。若涉及多城市拍摄或复杂特效，周期会相应延长，有月传媒集团会在启动前给出明确的节点表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">有月传媒集团可以只承接拍摄或只承接后期吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。我们支持单环节合作，也支持全流程打包。若客户已有脚本或素材，我们会先做一次素材与创意评估，再给出后期方案；若客户已有制作团队，我们也提供后期包装与调色的专项支持。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">素材版权与使用范围如何约定？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">项目合同中会明确成片与素材的使用范围、期限与区域。逾期或超范围使用需另行协商。涉及肖像、音乐与第三方素材的授权，有月传媒集团会在筹备阶段完成确认并留存凭证，交付时一并提供给客户。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">项目预算差异主要体现在哪些方面？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">主要来自拍摄天数、场景数量、人员配置、设备规格与后期复杂度。有月传媒集团会在报价单中逐项列明，便于客户按需增减。我们也提供分阶段投入的建议，先在关键节点验证传播效果，再扩大内容规模。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容上线后是否提供传播效果复盘？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">提供。成片交付后，我们会与客户共同回看播放、完播、互动与转化数据，梳理哪些内容结构带来了更好的反馈，并沉淀为下一阶段的内容建议。这也是多数客户与有月传媒集团保持长期合作的原因之一。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">商务合作</span>
+          <h2 id="contact-title">有想法，先聊聊</h2>
+          <p>无论是一次品牌影像拍摄，还是持续一年的内容运营，有月传媒集团都愿意先听你讲清楚目标与限制，再给出可执行的方案。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给同事</button>
+          </div>
+          <p style="font-size:.85rem;color:rgba(255,255,255,.72);margin-top:1.2rem">也可通过下方联系方式直接预约一次 30 分钟的线上沟通。</p>
+        </div>
+        <div class="contact-card">
+          <ul>
+            <li><b>商务热线</b><span>010-8000-6688</span></li>
+            <li><b>项目邮箱</b><span>hello@youyuemedia.example</span></li>
+            <li><b>总部地址</b><span>北京市朝阳区内容产业街区 8 号</span></li>
+            <li><b>工作室</b><span>杭州 · 成都 · 广州</span></li>
+            <li><b>服务时间</b><span>周一至周五 09:00–19:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>有月传媒集团</h3>
+        <p>以内容为核心的影视制作与品牌传播机构，提供纪录片、品牌影像、短视频矩阵、活动执行与全案营销整合服务。</p>
+      </div>
+      <div>
+        <h3>业务板块</h3>
+        <ul>
+          <li><a href="#services">纪录片拍摄</a></li>
+          <li><a href="#services">品牌形象片</a></li>
+          <li><a href="#services">短视频矩阵</a></li>
+          <li><a href="#services">活动影像执行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#about">集团简介</a></li>
+          <li><a href="#cases">代表案例</a></li>
+          <li><a href="#news">洞察资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系有月传媒集团</h3>
+        <ul>
+          <li><a href="#contact">商务合作咨询</a></li>
+          <li><a href="#contact">项目预算评估</a></li>
+          <li><a href="#contact">媒体采访联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 有月传媒集团 保留所有权利</span>
+      <span>影视内容制作 · 品牌传播 · 全案营销整合</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="backTop" type="button" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮当前锚点 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function setActive(){
+    var pos=window.scrollY+120, idx=0;
+    sections.forEach(function(sec,i){ if(sec.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){
+      if(i===idx){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* 服务筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#serviceCards .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('serviceSearch');
+  var status=document.getElementById('filterStatus');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.textContent.toLowerCase();
+      var catOk=(currentCat==='all'||cat===currentCat);
+      var qOk=(q===''||kw.indexOf(q)>-1);
+      var show=catOk&&qOk;
+      card.classList.toggle('hidden',!show);
+      if(show) visible++;
+    });
+    status.textContent='显示 '+visible+' / '+cards.length+' 项服务';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      currentCat=chip.getAttribute('data-filter');
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count');
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(countEl.textContent,10);
+      if(liked){ n=Math.max(0,n-1); btn.classList.remove('liked'); btn.setAttribute('aria-pressed','false'); }
+      else{ n=n+1; btn.classList.add('liked'); btn.setAttribute('aria-pressed','true'); }
+      countEl.textContent=n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      var txt=btn.querySelector('.save-text');
+      if(saved){btn.classList.remove('saved');btn.setAttribute('aria-pressed','false');txt.textContent='收藏';}
+      else{btn.classList.add('saved');btn.setAttribute('aria-pressed','true');txt.textContent='已收藏';}
+    });
+  });
+
+  /* 资讯展开折叠 */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.news-card');
+      var extra=card.querySelector('.extra');
+      if(extra){ extra.remove(); btn.innerHTML='展开阅读 <span aria-hidden="true">→</span>'; return; }
+      var p=document.createElement('span');
+      p.className='extra';
+      p.textContent=btn.getAttribute('data-more');
+      card.insertBefore(p,btn);
+      btn.textContent='收起';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalBody=document.getElementById('modalBody');
+  var modalTitle=document.getElementById('modalTitle');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可粘贴分享');}).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示弹窗 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    openModal('分享给同事',
+      '<p>以下信息可直接转发，方便同事快速了解有月传媒集团的服务。</p>'+
+      '<ul>'+
+      '<li>页面：有月传媒集团 · 影视内容制作与品牌传播</li>'+
+      '<li>亮点：纪录片 / 品牌形象片 / 短视频矩阵 / 全案营销整合</li>'+
+      '<li>商务热线：010-8000-6688</li>'+
+      '<li>项目邮箱：hello@youyuemedia.example</li>'+
+      '</ul>');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
